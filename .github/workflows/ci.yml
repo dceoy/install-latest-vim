@@ -18,7 +18,9 @@ jobs:
   shell-lint:
     permissions:
       contents: read
-    uses: dceoy/gha-for-devops/.github/workflows/shell-lint.yml@b71522b092e3b203d923a421ac949d629d6cb3b8  # v2.5.1
+      pull-requests: write
+      security-events: write
+    uses: dceoy/gha-for-devops/.github/workflows/shell-lint.yml@afc9769345f659a18bceedb77e7aafbc1fb1c914  # v2.5.2
     with:
       search-path: .
   dependabot-auto-merge:
@@ -32,7 +34,7 @@ jobs:
       actions: read
       checks: read
       statuses: read
-    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@b71522b092e3b203d923a421ac949d629d6cb3b8  # v2.5.1
+    uses: dceoy/gha-for-devops/.github/workflows/dependabot-auto-merge.yml@afc9769345f659a18bceedb77e7aafbc1fb1c914  # v2.5.2
     with:
       unconditional: true
     secrets:
